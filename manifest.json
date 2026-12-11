@@ -18,7 +18,8 @@
       "run_at": "document_end",
       "matches": [
         "*://*.slack.com/archives/*",
-        "*://*.slack.com/app_redirect*"
+        "*://*.slack.com/app_redirect*",
+        "*://*.slack.com/docs/*"
       ],
       "js": [
         "src/content.js"
